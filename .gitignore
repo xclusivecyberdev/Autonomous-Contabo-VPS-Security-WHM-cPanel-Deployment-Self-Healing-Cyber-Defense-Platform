@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# Configuration
+config/main.yaml
+config/.admin_password
+config/.whm_api_token
+config/ssl/*.pem
+config/ssl/*.key
+*.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+data/logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/db/
+
+# Secrets
+*.secret
+*.key
+*.pem
+secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Backup files
+*.bak
+*.backup
+backups/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Node modules (for UI)
+ui/node_modules/
+ui/dist/
+ui/build/
+
+# ML Models (large files)
+*.pkl
+*.h5
+*.model
+data/ml_models/*.pkl
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Security
+*.pem
+*.crt
+*.csr
